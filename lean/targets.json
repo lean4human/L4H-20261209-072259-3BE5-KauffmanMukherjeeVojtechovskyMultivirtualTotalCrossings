@@ -9,5 +9,35 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-072259-3BE5-KauffmanMukherjeeVojtechovskyMultivirtualTotalCrossings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix two distinct virtual crossing types $\\alpha$ and $\\beta$. For each positive integer $n$, form $K(n)$ as in Figure 20 by closing two strands with $2n$ successive virtual twists, alternating types $\\alpha,\\beta$, followed by one positive classical crossing. Is $\\operatorname{cr}_t(K(n))=2n+1$ for every $n\\ge 1$?",
+          "title": "Total crossing number of the alternating two-type multi-virtual knots (Kauffman–Mukherjee–Vojtěchovský, Problem 6.6)",
+          "value": "An exact minimum would determine how the smallest diagram size grows for an explicit family represented with one classical crossing. The question asks whether the alternating virtual twists force the full total crossing count."
+        },
+        "zh": {
+          "statement": "固定两种不同的虚交叉类型 $\\alpha$ 和 $\\beta$。对每个正整数 $n$，按图 20 的方式构造 $K(n)$。将两股依次作 $2n$ 次虚扭转，交替使用 $\\alpha,\\beta$ 两种类型，再作一次正的经典交叉并闭合。对所有 $n\\ge 1$，是否都有 $\\operatorname{cr}_t(K(n))=2n+1$？",
+          "title": "交替两型多重虚结的总交叉数（Kauffman–Mukherjee–Vojtěchovský，问题 6.6）",
+          "value": "这个最小值可以刻画一族具有单个经典交叉的显式代表图所对应的结，其最小图的交叉数如何增长。问题的核心是交替的虚扭转是否迫使总交叉数达到给出的上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Louis H. Kauffman",
+          "Sujoy Mukherjee",
+          "Petr Vojtěchovský"
+        ],
+        "locator": "arXiv:2504.09368v1, §6.3, Problem 6.6 and Figure 20, printed p. 27; construction on pp. 26–27; total crossing number in §2.4, p. 8.",
+        "path": "README.md",
+        "prior_credit": "The three authors construct the diagrams attaining the upper bound of 2n+1 and prove in Proposition 6.5 that the knots indexed by distinct odd primes are inequivalent. They leave equality open in Problem 6.6.",
+        "revision": "d407ec7aa626cbab49251423b95e4ca773458f22",
+        "sha256": "4fcf601ea0d78c9fb7cc7e42a36f4b8cac0e1328d6650a874e9733cf3aa97e04"
+      },
+      "state": "preparing",
+      "target_digest": "9b02ba3ddb1415487983d8361d84b85048e223eb87c7f5956d5d3963767a603a"
+    }
+  }
 }
