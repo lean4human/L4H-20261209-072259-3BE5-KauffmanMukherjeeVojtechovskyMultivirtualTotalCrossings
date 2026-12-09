@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At one twist pair the two distinct types both occur. The zero-pair extension consists of a positive curl removable by a first move.",
+      "clause": "figure-family-and-parameter",
+      "conclusion": "The final classical crossing exchanges the strand positions after an even number of virtual exchanges, so closing the braid gives one component.",
+      "definitions": "The first traversal alternates labels zero and one and the second uses their other branches. The shared identifier pairs the two visits at each crossing.",
+      "dependencies": "The construction on printed page 26, Figure 20 on page 27, and the target's local crossing conventions specify the visit order and signs.",
+      "hypotheses": "The virtual types are distinct, and the final classical crossing is positive. In Figure 20 the upper starting branch passes over at that crossing.",
+      "nonvacuity": "The displayed closure has 2n+1 crossing sites. Figure 20 has six alternating virtual sites and the classical site on the right.",
+      "quantifiers": "The clause covers the family member for each positive natural number, with 2n virtual twists and one fixed classical crossing.",
+      "scope_and_credit": "The positive integer convention makes explicit the nonempty alternating family in the construction by Kauffman, Mukherjee, and Vojtěchovský.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty word is the round crossing-free knot. A sphere map with loops or repeated edges still counts faces by permutation cycles.",
+      "clause": "planar-diagram-domain",
+      "conclusion": "Requiring F=V+2 makes the capped ribbon graph a sphere, so choosing an exterior point realizes the word as a plane diagram.",
+      "definitions": "The two distinct branch visits carry the same crossing kind. Incoming and outgoing darts and the rotational turn determine one cyclic walk around each face.",
+      "dependencies": "This clause uses the standard correspondence of oriented rotation systems with cellular embeddings, together with the list-level pairing and face-cycle definitions.",
+      "hypotheses": "The ribbon graph is connected by its traversal and orientable by its rotations. At each vertex there are four darts, giving twice as many edges as vertices.",
+      "nonvacuity": "Figure 20 realizes the encoding for n=3. The braid and its closures provide the evident planar construction for each positive index.",
+      "quantifiers": "Every comparison word represents one cyclic traversal. In a nonempty word the pairing conditions apply to every passage of every crossing.",
+      "scope_and_credit": "The diagram domain comes from the planar one-component case of Section 2. The definition of the minimum on page 8 ranges over these diagrams.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the local face is exterior, a crossing-free detour can move the exterior across a common edge first. Natural labels accommodate every finite collection of types in a sequence.",
+      "clause": "move-equivalence",
+      "conclusion": "The symmetric transitive closure includes the classical and the generating multi-virtual moves. Conversely each encoded patch with planar endpoints realizes the corresponding local move on the sphere.",
+      "definitions": "The first move deletes a curl, the second deletes a bigon, and the third reverses passage order on the three local strands. Rotation and identifier changes adjust the encoding.",
+      "dependencies": "Theorems 2.2 and 2.4 generate diagram equivalence with classical and virtual moves. The type relabeling argument of Theorem 2.5 preserves validity and crossing counts for extra labels identified with alpha.",
+      "hypotheses": "Local crossing identifiers are fresh in the exterior. The rotation system makes the internal curl, bigon, or triangle edges bound a face. The virtual detouring strand crosses both others with a common label.",
+      "nonvacuity": "The initial diagram is equivalent to itself. Cyclic rotation and injective crossing renaming leave the diagram and its crossing count unchanged.",
+      "quantifiers": "A finite sequence can use each local move in either direction on any adjacent planar representatives. The word context includes every cyclic traversal order of the local strands.",
+      "scope_and_credit": "The permitted detours are those defined on page 3 by the paper's authors. The figure-specific comparison depends only on the distinct fixed labels alpha and beta.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty list gives zero, and a diagram having only virtual crossings also contributes its full crossing count.",
+      "clause": "total-crossings",
+      "conclusion": "Minimizing this diagram count over the equivalence class gives the total crossing number defined in Section 2.4.",
+      "definitions": "The word length is twice the number of crossings because each distinct identifier is visited exactly once on each branch.",
+      "dependencies": "The pairing predicate supplies the counting invariant and the move-equivalence predicate restricts which words enter the minimum.",
+      "hypotheses": "All words compared by the target satisfy the diagram conditions, so division by two is exact and counts both classical and virtual sites.",
+      "nonvacuity": "The n=3 family word has fourteen passages, giving the seven sites visible in Figure 20.",
+      "quantifiers": "The crossing count applies to every representative in the equivalence class and includes every paired site in its cyclic word.",
+      "scope_and_credit": "The total crossing definition is due to the cited authors on printed page 8, Section 2.4, and is the quantity asked for in Problem 6.6.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The domain begins at one twist pair and includes composite and even indices as well as odd prime indices.",
+      "clause": "attainment-and-universal-lower-bound",
+      "conclusion": "The required value is exactly 2n+1. A strictly smaller equivalent representative at any positive index would refute the frozen proposition.",
+      "definitions": "The existence and lower-bound conjuncts express exact minimum and use the same family member, same equivalence relation, and same crossing count.",
+      "dependencies": "The attainment argument uses the planar family word. The lower bound concerns all equivalent diagrams under the generators fixed by Section 2.",
+      "hypotheses": "The sole parameter hypothesis is 0<n. The universal diagram comparison is conditional on equivalence to that particular family member.",
+      "nonvacuity": "The braid closure provides the attaining candidate, whose crossing count is visibly 2n+1 and which lies in its own equivalence class.",
+      "quantifiers": "For each positive natural n there must be one attaining representative and the same lower bound must hold for every equivalent representative.",
+      "scope_and_credit": "The affirmative proposition is the equality asked in Problem 6.6 on page 27. The authors supply the upper bound and return to the whole family after Proposition 6.5.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eeb4b780520ac657dc3a94dbad8eb9f40abde766690c8f964c0faf155244d134",
+  "repository": "lean4human/L4H-20261209-072259-3BE5-KauffmanMukherjeeVojtechovskyMultivirtualTotalCrossings",
+  "reviewer_operation": "site-review-IfqzI_PIZUmY1qLSWdD0a-bwQP8Y8YhC73A9a1FI9rk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Problem 6.6 and Figure 20 on printed page 27, the construction on page 26, and the crossing definition on page 8 together determine the family and the minimum. For each positive twist-pair count, starting along the upper strand of Figure 20 traverses the alternating twists and the positive overpass, then the same twists on their opposite branches and the underpass. A paired one-component word gives the rotation system of a connected four-valent graph, and the Euler sphere condition singles out plane-realizable diagrams. The local patches give the classical and multi-virtual generators of Theorems 2.2 and 2.4, with planar isotopy encoded by the embedding data up to the choice of exterior face. A crossing-free detour across a segment of an edge changes that choice. The target counts both kinds of crossings and binds an attaining witness and a universal lower bound. The prime restriction in Proposition 6.5 belongs to its separate inequivalence theorem. Problem 6.7 asks to start a catalogue. The original authors leave the equality open in this fixed version.",
+  "source_digest": "4fcf601ea0d78c9fb7cc7e42a36f4b8cac0e1328d6650a874e9733cf3aa97e04",
+  "target_id": "proposition"
+}
