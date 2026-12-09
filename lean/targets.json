@@ -24,6 +24,30 @@
           "value": "这个最小值可以刻画一族具有单个经典交叉的显式代表图所对应的结，其最小图的交叉数如何增长。问题的核心是交替的虚扭转是否迫使总交叉数达到给出的上界。"
         }
       },
+      "review": {
+        "boundary_cases": "The least index is n=1. Allowing zero twist pairs gives a removable positive curl, whose minimum total crossing count is zero. The empty diagram word representing a round circle is allowed in the comparison class.",
+        "correspondence": {
+          "conclusion": "For every family index in that domain, there is an equivalent diagram with exactly 2n+1 crossings and every equivalent diagram has at least 2n+1 crossings.",
+          "correspondence": "The cyclic word records two visits per crossing and rotation data giving a sphere embedding. The local word replacements realize the move generators from Theorems 2.2 and 2.4. The final conjunction is attained equality for the minimum.",
+          "definitions": "Section 2 fixes the virtual types and generates equivalence by isotopy and Reidemeister moves, including same-type detours. Section 2.4 minimizes the combined count of classical and virtual crossings.",
+          "hypotheses": "The two virtual types are distinct and used in alternation. The number of twist pairs is a positive integer, and the final classical crossing in the constructed diagram is positive.",
+          "reviewer": "site-review-IfqzI_PIZUmY1qLSWdD0a-bwQP8Y8YhC73A9a1FI9rk",
+          "scope": "The equality uses every positive family index. The source leaves the natural-number boundary implicit. The two-type family uses at least one twist pair, and Proposition 6.5 uses odd primes only for pairwise inequivalence.",
+          "source_statement": "Section 6.3 constructs an oriented one-component knot from 2n alternating virtual twists followed by one positive classical crossing. Problem 6.6 on page 27 asks whether its minimum total crossing count equals 2n+1."
+        },
+        "dependencies": "The frozen target imports Mathlib.Data.List.Basic. It defines its paired visits, face permutation, local templates, diagram equivalence and crossing count in the same file.",
+        "domains": "The target ranges over all positive natural numbers and over planar one-component diagrams encoded by finite cyclic words. Natural labels name virtual types, with 0 and 1 assigned to the two in Figure 20.",
+        "evidence": {
+          "audit_sha256": "ec3fa38bed64849bab1fb792db135bb56814a6e4481b77797cac85eced35f4cc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "eeb4b780520ac657dc3a94dbad8eb9f40abde766690c8f964c0faf155244d134"
+        },
+        "nonvacuity": "Closing the displayed two strands after the final classical crossing produces a one-component planar representative for every positive n. Its own class contains that representative, with 2n+1 total crossings.",
+        "preparer": "site-publication-d407ec7aa626cbab49251423b95e4ca773458f22",
+        "reviewer": "site-review-IfqzI_PIZUmY1qLSWdD0a-bwQP8Y8YhC73A9a1FI9rk",
+        "source_sha256": "4fcf601ea0d78c9fb7cc7e42a36f4b8cac0e1328d6650a874e9733cf3aa97e04",
+        "target_digest": "9b02ba3ddb1415487983d8361d84b85048e223eb87c7f5956d5d3963767a603a"
+      },
       "source": {
         "authors": [
           "Louis H. Kauffman",
@@ -36,7 +60,7 @@
         "revision": "d407ec7aa626cbab49251423b95e4ca773458f22",
         "sha256": "4fcf601ea0d78c9fb7cc7e42a36f4b8cac0e1328d6650a874e9733cf3aa97e04"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9b02ba3ddb1415487983d8361d84b85048e223eb87c7f5956d5d3963767a603a"
     }
   }
